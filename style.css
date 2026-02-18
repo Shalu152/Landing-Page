@@ -1,0 +1,83 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.stats{
+  background:#2f2f2f;
+}
+
+.stat-circle {
+  width: 110px;
+  height: 110px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.top-btn{
+  background:#1bbc9b;
+  border:none;
+  padding:10px 22px;
+  border-radius:30px;
+  font-size:14px;
+  color: #fff;
+}
+.top-btn:hover{
+  background:#34c2a6;
+  color: #fff;
+
+}
+
+.object-fit-cover {
+  object-fit: cover;
+  min-height: 340px;
+}
+
+.section-title::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: #1bbc9b;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+}
+
+.bg-theme {
+  background-color: #1bbc9b;
+}
+
+.text-theme {
+  color: #1bbc9b;
+}
+
+@media (min-width: 768px) {
+  .border-md-end {
+    border-right: 1px solid rgb(187, 186, 186);
+  }
+}
+.developer-logo {
+  height: 80px;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.developer-logo img {
+  max-height: 70px;          
+  width: auto;
+}
+
+.text-property {
+  color: #4e5459;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #ccc;
+}
+
+.carousel-indicators .active {
+  background-color: #1bbc9b;
+}
